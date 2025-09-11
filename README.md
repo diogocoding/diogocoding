@@ -1,13 +1,20 @@
 # Seja Bem vindo(a) ao meu cantinho 👋
 ### Me chamo, Diogo Nascimento e gostaria de te mostrar algumas coisas que venho construindo 🧱
 
-<p align="center">
-  <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExN2Y3Y2U5M2VlZWM3ZDI3YjEwZWZlMmVjYWM2YzQ4YWI1ZGU5M2FjZCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/qgQUggAC3Pfv687qPC/giphy.gif" width="200" />
-</p>
+<br>
 
-Analista e Desenvolvedor de Sistemas em formação, com uma jornada que começou na ciência. Cursei **Biologia**, com uma paixão por dados e investigações que me levou a atuar com **diagnóstico molecular de leucemias** e análises coproparasitológicas.
+<table>
+  <tr>
+    <td>
+      Analista e Desenvolvedor de Sistemas em formação, com uma jornada que começou na ciência. Cursei <b>Biologia</b>, com uma paixão por dados e investigações que me levou a atuar com <b>diagnóstico molecular de leucemias</b> e análises coproparasitológicas.
+    </td>
+    <td>
+      <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExN2Y3Y2U5M2VlZWM3ZDI3YjEwZWZlMmVjYWM2YzQ4YWI1ZGU5M2FjZCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/qgQUggAC3Pfv687qPC/giphy.gif" width="200" />
+    </td>
+  </tr>
+</table>
 
-##### Hoje, estou em transição de carreira para a área de Tecnologia, com o objetivo de unir o rigor analítico da Biologia com o poder do código.
+###### Hoje, estou em transição de carreira para a área de Tecnologia, com o objetivo de unir o rigor analítico da Biologia com o poder do código.
 ---
 
 ### 🚀 Minha Jornada Atual em Tecnologia
