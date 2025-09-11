@@ -6,7 +6,7 @@
 <table>
   <tr>
     <td>
-      Analista e Desenvolvedor de Sistemas em formação, com uma jornada que começou na ciência. Cursei <b>Biologia</b>, com uma paixão por dados e investigações que me levou a atuar com <b>diagnóstico molecular de leucemias</b> e análises coproparasitológicas.
+      Analista e Desenvolvedor de Sistemas em formação, com uma jornada que começou na ciência. Cursei <b>Biologia</b>, com uma paixão por dados e investigações que me levaram a atuar com <b>diagnóstico molecular de leucemias</b> e análises coproparasitológicas.
     </td>
     <td>
       <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExN2Y3Y2U5M2VlZWM3ZDI3YjEwZWZlMmVjYWM2YzQ4YWI1ZGU5M2FjZCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/qgQUggAC3Pfv687qPC/giphy.gif" width="200" />
