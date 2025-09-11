@@ -1,5 +1,5 @@
 # Seja Bem vindo(a) ao meu cantinho 👋
-### Me chamo, Diogo Nascimento e gostaria de te mostrar algumas coisas que venho construindo 🧱
+### Me chamo Diogo Nascimento e gostaria de te mostrar algumas coisas que venho construindo 🧱
 
 <br>
 
