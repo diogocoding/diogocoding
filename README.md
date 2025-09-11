@@ -47,5 +47,5 @@ Adoraria trocar ideias sobre tecnologia, biologia ou como podemos misturar os do
 
 <p align="left">
 <a href="https://linkedin.com/in/diogo-nascimento-da-silva-0442a0277" target="_blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="meu-linkedin" height="30" width="40" /></a>
-<a href="mailto:diogocoding@gmail.com" target="_blank"><img align="center" src="https://i.postimg.cc/gkXQ9wJp/google-mail-gmail-logo-icon-159346.png" alt="meu-email" height="50" width="50" /></a>
+<a href="https://mail.google.com/mail/u/0/?tab=rm&ogbl#inbox" target="_blank"><img align="center" src="https://i.postimg.cc/gkXQ9wJp/google-mail-gmail-logo-icon-159346.png" alt="meu-email" height="50" width="50" /></a>
 </p>
