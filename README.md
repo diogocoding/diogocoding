@@ -88,15 +88,15 @@ Projetos que demonstram minha experiência prática na construção de aplicaç�
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/diogocoding/hubcomercial-saude-copia">Nexo Comercial</a></h3>
-      <p>Plataforma demonstrativa de inteligência comercial. Reúne indicadores, acompanhamento de funil, filtros e análise de leads em um painel integrado a uma API própria. Os dados exibidos são fictícios.</p>
+      <p>Plataforma demonstrativa de inteligência comercial, com indicadores, acompanhamento de funil, filtros e análise de leads em painel integrado a uma API própria. Utiliza dados fictícios e possui demonstração pública.</p>
       <p><strong>Stack:</strong> Node.js, Express, JavaScript, HTML, CSS e Render.</p>
       <a href="https://nexo-comercial-demo-kqck.onrender.com">Ver demonstração</a> · <a href="https://github.com/diogocoding/hubcomercial-saude-copia">Código-fonte</a>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/diogocoding/meu-curriculo-app-reactnative">Meu Currículo App</a></h3>
-      <p>Aplicativo mobile desenvolvido para organizar e apresentar informações profissionais em uma interface própria, com navegação por seções e janelas modais.</p>
-      <p><strong>Stack:</strong> React Native, Expo e TypeScript.</p>
-      <a href="https://github.com/diogocoding/meu-curriculo-app-reactnative">Explorar repositório</a>
+      <h3><a href="https://github.com/diogocoding/LukeMuke-System">Luke Muke System</a></h3>
+      <p>Sistema de gestão para atelier de moda masculina, com API, painel administrativo, controle de produtos e variantes, ponto de venda e vitrine pública.</p>
+      <p><strong>Stack:</strong> C#, ASP.NET Core 8, Entity Framework Core, React, Vite e PostgreSQL.</p>
+      <a href="https://github.com/diogocoding/LukeMuke-System">Código-fonte e documentação</a>
     </td>
   </tr>
   <tr>
@@ -104,13 +104,13 @@ Projetos que demonstram minha experiência prática na construção de aplicaç�
       <h3><a href="https://github.com/diogocoding/asas-system">Sistema Asas</a></h3>
       <p>Aplicação web de acompanhamento de cadência comercial, com dashboard de performance, fila individual de leads, registro de interações e playbook.</p>
       <p><strong>Stack:</strong> Next.js, React, JavaScript e Supabase.</p>
-      <a href="https://github.com/diogocoding/asas-system">Explorar repositório</a>
+      <a href="https://github.com/diogocoding/asas-system">Código-fonte e documentação</a>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/diogocoding/LukeMuke-System">Luke Muke System</a></h3>
-      <p>Sistema de gestão para atelier de moda masculina, com API, painel administrativo, controle de produtos e variantes, ponto de venda e vitrine pública.</p>
-      <p><strong>Stack:</strong> C#, ASP.NET Core 8, Entity Framework Core, React, Vite e PostgreSQL.</p>
-      <a href="https://github.com/diogocoding/LukeMuke-System">Explorar repositório</a>
+      <h3><a href="https://github.com/diogocoding/meu-curriculo-app-reactnative">Meu Currículo App</a></h3>
+      <p>Aplicativo mobile desenvolvido para organizar e apresentar informações profissionais em uma interface própria, com navegação por seções e janelas modais.</p>
+      <p><strong>Stack:</strong> React Native, Expo e TypeScript.</p>
+      <a href="https://github.com/diogocoding/meu-curriculo-app-reactnative">Código-fonte e documentação</a>
     </td>
   </tr>
 </table>
