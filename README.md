@@ -1,77 +1,163 @@
-# Seja Bem vindo(a) ao meu cantinho 👋
-### Me chamo Diogo Nascimento e gostaria de te mostrar algumas coisas que venho construindo 🧱
+<!--
+  README de perfil: github.com/diogocoding
+  Atualizado para destacar projetos, stack e trajetória sem inflar níveis de experiência.
+-->
 
-<br>
+<div align="center">
+
+  <img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:111827,50:312e81,100:0f766e&text=Diogo%20Nascimento&fontColor=ffffff&fontSize=48&fontAlignY=42&desc=Software%20Developer%20%7C%20Building%20useful%20things&descAlignY=62&descSize=16" width="100%" alt="Banner Diogo Nascimento" />
+
+  <a href="https://github.com/diogocoding">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=700&lines=Transformando+problemas+em+solu%C3%A7%C3%B5es.;Backend%2C+integra%C3%A7%C3%B5es+e+experi%C3%AAncias+web.;Aprendizado+cont%C3%ADnuo%2C+projetos+reais+e+curiosidade." alt="Apresentação animada" />
+  </a>
+
+  <p>
+    <a href="https://www.linkedin.com/in/diogo-nascimerito-da-silva-diogocoding">
+      <img src="https://img.shields.io/badge/LinkedIn-conectar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    </a>
+    <a href="mailto:diogocoding@gmail.com">
+      <img src="https://img.shields.io/badge/Email-falar%20comigo-444444?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    </a>
+    <a href="https://github.com/diogocoding?tab=repositories">
+      <img src="https://img.shields.io/badge/Projetos-explorar-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repositórios" />
+    </a>
+  </p>
+
+  <sub>Recife, Pernambuco, Brasil · ADS · Desenvolvimento de Software</sub>
+
+</div>
+
+---
+
+## Olá, eu sou Diogo.
+
+Sou estudante de **Análise e Desenvolvimento de Sistemas** e desenvolvedor com interesse especial em backend, integração de sistemas e construção de aplicações que resolvem problemas do mundo real.
+
+Minha trajetória também passou pela Biologia. Essa mudança ampliou meu interesse por investigação, análise de padrões e pensamento sistêmico. Hoje levo essa mesma curiosidade para o desenvolvimento de software: entender o problema, estruturar uma solução e transformar a ideia em algo utilizável.
+
+Gosto de trabalhar em projetos de ponta a ponta, da modelagem de dados e regras de negócio até APIs, interfaces e publicação. Mais do que acumular tecnologias, meu objetivo é entender como as peças se conectam.
+
+> **Meu jeito de desenvolver:** curiosidade para investigar, método para construir e responsabilidade para entregar.
+
+## No que estou trabalhando
+
+- Aprofundando fundamentos de programação, orientação a objetos e arquitetura de software.
+- Desenvolvendo aplicações web com APIs, bancos de dados e interfaces integradas.
+- Estudando o ecossistema **SAP**, com foco na trilha de formação em **ABAP**.
+- Evoluindo em qualidade de código, testes, documentação e boas práticas de desenvolvimento.
+
+## Projetos em destaque
+
+Selecionei projetos que representam diferentes partes do meu aprendizado e da minha experiência prática.
 
 <table>
-  <tr>
-    <td>
-      Analista e Desenvolvedor de Sistemas em formação. Iniciei na biologia, e foi através dela que fui introduzido na investigação e no entendimento de padrões e sistemas, com mais profundidade.
-    </td>
-    <td>
-      <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExN2Y3Y2U5M2VlZWM3ZDI3YjEwZWZlMmVjYWM2YzQ4YWI1ZGU5M2FjZCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/qgQUggAC3Pfv687qPC/giphy.gif" width="200" />
-    </td>
-  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/diogocoding/LukeMuke-System">Luke Muke System</a></h3>
+      <p>Aplicação de gestão desenvolvida como projeto full stack, conectando interface web, backend e persistência de dados.</p>
+      <p><strong>Stack:</strong> C#, ASP.NET Core, React, Vite, Supabase.</p>
+      <a href="https://github.com/diogocoding/LukeMuke-System">Explorar repositório</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/diogocoding/hubcomercial-saude-copia">Nexo Comercial</a></h3>
+      <p>Dashboard demonstrativo de inteligência comercial, com indicadores, funil, filtros, análise de leads e API própria. Utiliza dados fictícios em ambiente de demonstração.</p>
+      <p><strong>Stack:</strong> Node.js, Express, JavaScript, HTML, CSS, Render.</p>
+      <a href="https://nexo-comercial-demo-kqck.onrender.com">Ver demonstração</a> · <a href="https://github.com/diogocoding/hubcomercial-saude-copia">Código-fonte</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/diogocoding/asas-system">Sistema Asas</a></h3>
+      <p>Projeto de aplicação colaborativa com foco em organização de operações, gestão de informações e experiência de uso.</p>
+      <p><strong>Stack:</strong> React, Next.js, Supabase.</p>
+      <a href="https://github.com/diogocoding/asas-system">Explorar repositório</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/diogocoding/meu-curriculo-app-reactnative">Meu Currículo App</a></h3>
+      <p>Aplicativo mobile criado para apresentar informações profissionais em uma experiência simples e responsiva.</p>
+      <p><strong>Stack:</strong> React Native, TypeScript.</p>
+      <a href="https://github.com/diogocoding/meu-curriculo-app-reactnative">Explorar repositório</a>
+    </td>
+  </tr>
 </table>
 
-###### Descobri que essa é a exata base do desenvolvimento de software, e hoje meu objetivo é aplicar essa fundação para construir aplicações que resolvem problemas complexos.
----
+<details>
+  <summary><strong>Mais projetos e experimentos</strong></summary>
 
-### 👨‍💻 Sobre Mim
+  - [API de Biblioteca](https://github.com/diogocoding/biblioteca-api-backend), estudos de backend e construção de API.
+  - [E-commerce com Microsserviços](https://github.com/diogocoding/ecommerce-microservices-dotnet), exploração de arquitetura e serviços com .NET.
+  - [Análise exploratória do Titanic](https://github.com/diogocoding/titanic-analise-exploratoria-python-EDA), análise de dados com Python.
+  - [Fit & Love](https://github.com/diogocoding/fit-love-demo), aplicação web experimental para organização de treinos e informações.
+  - [Sistema de hospedagem](https://github.com/diogocoding/Sistema-de-Hospedagem-de-um-Hotel-no-CSharp), exercício de orientação a objetos com C#.
 
-Sou **Desenvolvedor Full-Stack** focado em construir soluções robustas com **C#/.NET** e interfaces interativas com o ecossistema **JavaScript (React, React Native e TypeScript)**. Tenho experiência prática com **Firebase (Realtime Database e Firestore)** e habilidades em **Análise de Dados com Python**.
+</details>
 
-Atualmente, estou 🎓 cursando **Análise e Desenvolvimento de Sistemas** na Faculdade SENAC (bolsista pelo projeto "Embarque Digital").
+## Tecnologias e ferramentas
 
----
+As tecnologias abaixo representam ferramentas com as quais já tive contato em estudos e projetos. A profundidade de experiência varia conforme a tecnologia.
 
-### 🧱 Projetos em Destaque
+<div align="center">
 
-Aqui estão alguns projetos que você pode explorar no meu perfil:
+  **Backend e linguagens**
 
-* **Full-Stack | Lista de Presentes Interativa:** Aplicação web para gerenciar listas de presentes, usando JavaScript e Firebase Realtime Database para atualizações em tempo real.
-* **Front-End | Fit & Love (PWA):** PWA para gerenciamento de perfis de treino e dietas, focado em JavaScript puro (Vanilla JS) e Cloud Firestore.
-* **Mobile | Meu Currículo App:** Aplicativo de currículo pessoal desenvolvido com React Native e TypeScript como projeto acadêmico.
-* **Back-End (Estudos) | Sistemas em C#:** Projetos práticos (Sistema de Hotel, Estacionamento) aplicando Orientação a Objetos, MVC e regras de negócio com C#/.NET.
-* **Análise de Dados | Titanic:** Análise Exploratória de Dados (EDA) completa com Python (Pandas, Scikit-learn, Matplotlib) para identificar fatores de sobrevivência.
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,java,spring,nodejs,express,js,ts,python" alt="C sharp, .NET, Java, Spring, Node.js, Express, JavaScript, TypeScript e Python" />
 
----
+  **Frontend e mobile**
 
-### 🔧 Minha Stack de Tecnologias
+  <img src="https://skillicons.dev/icons?i=react,nextjs,html,css,vite" alt="React, Next.js, HTML, CSS e Vite" />
 
-<p align="left">
-  <strong>Back-End (Foco Principal):</strong><br>
-  <a href="https://learn.microsoft.com/en-us/dotnet/csharp/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/></a>
-  <a href="https://dotnet.microsoft.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dot-net/dot-net-original.svg" alt=".net" width="40" height="40"/></a>
-  <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" alt="mssql" width="40" height="40"/></a>
-  <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/firebase/firebase-plain.svg" alt="firebase" width="40" height="40"/></a>
-  <br><i>(Experiência em API REST, SQL e Firebase)</i>
-</p>
-<p align="left">
-  <strong>Front-End:</strong><br>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="html5" width="40" height="40"/></a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/CSS" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="css3" width="40" height="40"/></a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/></a>
-  <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/></a>
-  <a href="https://reactjs.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="react/react-native" width="40" height="40"/></a>
-</p>
-<p align="left">
-  <strong>Dados & Ferramentas:</strong><br>
-  <a href="https://www.python.org" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/></a>
-  <a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/></a>
-  <a href="https://github.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" alt="github" width="40" height="40"/></a>
-  <a href="https://code.visualstudio.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" alt="vscode" width="40" height="40"/></a>
-</p>
+  **Banco de dados, cloud e ferramentas**
 
----
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,supabase,firebase,git,github,docker,vscode" alt="PostgreSQL, MySQL, SQLite, Supabase, Firebase, Git, GitHub, Docker e VS Code" />
 
-### 📫 Conecte-se comigo
+</div>
 
-Adoraria trocar ideias sobre tecnologia, biologia ou como podemos misturar os dois!
+### Fundamentos que busco fortalecer
 
-<p align="left">
-<a href="https://www.linkedin.com/in/diogo-nascimerito-da-silva-diogocoding" target="_blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="30" width="40" /></a>
-<a href="https://github.com/diogocoding" target="_blank"><img align="center" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" alt="GitHub" height="30" width="40" /></a>
-</p>
+- Lógica de programação e estruturas de dados.
+- Programação orientada a objetos e organização em camadas.
+- APIs REST, integração entre sistemas e regras de negócio.
+- SQL, modelagem relacional e manipulação de dados.
+- Testes, versionamento, documentação e manutenção.
 
-**Email:** [diogocoding@gmail.com](mailto:diogocoding@gmail.com)
+## Minha atividade no GitHub
+
+<div align="center">
+  <a href="https://github.com/diogocoding">
+    <img height="165" src="https://github-readme-stats.vercel.app/api?username=diogocoding&show_icons=true&hide_border=true&theme=tokyonight&rank_icon=github" alt="Estatísticas do GitHub" />
+  </a>
+  <a href="https://github.com/diogocoding">
+    <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=diogocoding&layout=compact&hide_border=true&theme=tokyonight" alt="Linguagens mais utilizadas" />
+  </a>
+</div>
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=diogocoding&theme=tokyonight&hide_border=true" alt="Sequência de contribuições no GitHub" />
+</div>
+
+<sub>Os cartões acima são gerados por serviços externos e podem ficar temporariamente indisponíveis. As estatísticas refletem os repositórios públicos e não representam, isoladamente, nível de domínio técnico.</sub>
+
+## Um pouco além do código
+
+Minha formação anterior em Biologia me ensinou a observar, investigar e questionar. No desenvolvimento, aplico essa mentalidade para compreender requisitos, analisar comportamentos e buscar soluções consistentes.
+
+Também valorizo comunicação, colaboração e aprendizado contínuo. Tenho inglês avançado e gosto de explorar como tecnologia e processos podem trabalhar melhor juntos.
+
+## Vamos conversar?
+
+Estou aberto a trocar experiências, colaborar em projetos e conhecer oportunidades na área de tecnologia.
+
+<div align="center">
+
+  <a href="mailto:diogocoding@gmail.com">
+    <img src="https://img.shields.io/badge/Entre%20em%20contato-E--mail-2563EB?style=for-the-badge&logo=gmail&logoColor=white" alt="Enviar email" />
+  </a>
+  <a href="https://www.linkedin.com/in/diogo-nascimerito-da-silva-diogocoding">
+    <img src="https://img.shields.io/badge/Me%20encontre%20no-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+
+  <br /><br />
+
+  <sub>Feito com intenção, curiosidade e commits. · Diogo Nascimento</sub>
+
+</div>
