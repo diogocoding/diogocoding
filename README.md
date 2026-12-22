@@ -48,35 +48,35 @@ Gosto de trabalhar em projetos de ponta a ponta, da modelagem de dados e regras 
 
 ## Projetos em destaque
 
-Selecionei projetos que representam diferentes partes do meu aprendizado e da minha experiência prática.
+Projetos que mostram diferentes frentes da minha experiência prática, desde sistemas web com regras de negócio e APIs até aplicações mobile.
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/diogocoding/LukeMuke-System">Luke Muke System</a></h3>
-      <p>Aplicação de gestão desenvolvida como projeto full stack, conectando interface web, backend e persistência de dados.</p>
-      <p><strong>Stack:</strong> C#, ASP.NET Core, React, Vite, Supabase.</p>
-      <a href="https://github.com/diogocoding/LukeMuke-System">Explorar repositório</a>
+      <h3><a href="https://github.com/diogocoding/hubcomercial-saude-copia">Nexo Comercial</a></h3>
+      <p>Plataforma demonstrativa de inteligência comercial. Reúne indicadores, acompanhamento de funil, filtros e análise de leads em um painel integrado a uma API própria. Os dados exibidos são fictícios.</p>
+      <p><strong>Stack:</strong> Node.js, Express, JavaScript, HTML, CSS e Render.</p>
+      <a href="https://nexo-comercial-demo-kqck.onrender.com">Ver demonstração</a> · <a href="https://github.com/diogocoding/hubcomercial-saude-copia">Código-fonte</a>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/diogocoding/hubcomercial-saude-copia">Nexo Comercial</a></h3>
-      <p>Dashboard demonstrativo de inteligência comercial, com indicadores, funil, filtros, análise de leads e API própria. Utiliza dados fictícios em ambiente de demonstração.</p>
-      <p><strong>Stack:</strong> Node.js, Express, JavaScript, HTML, CSS, Render.</p>
-      <a href="https://nexo-comercial-demo-kqck.onrender.com">Ver demonstração</a> · <a href="https://github.com/diogocoding/hubcomercial-saude-copia">Código-fonte</a>
+      <h3><a href="https://github.com/diogocoding/meu-curriculo-app-reactnative">Meu Currículo App</a></h3>
+      <p>Aplicativo mobile desenvolvido para organizar e apresentar informações profissionais em uma interface própria. Um projeto voltado à construção de experiências mobile com componentes reutilizáveis e TypeScript.</p>
+      <p><strong>Stack:</strong> React Native e TypeScript.</p>
+      <a href="https://github.com/diogocoding/meu-curriculo-app-reactnative">Explorar repositório</a>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/diogocoding/asas-system">Sistema Asas</a></h3>
-      <p>Projeto de aplicação colaborativa com foco em organização de operações, gestão de informações e experiência de uso.</p>
-      <p><strong>Stack:</strong> React, Next.js, Supabase.</p>
+      <p>Aplicação colaborativa com foco na organização de operações, gestão de informações e experiência de uso.</p>
+      <p><strong>Stack:</strong> React, Next.js e Supabase.</p>
       <a href="https://github.com/diogocoding/asas-system">Explorar repositório</a>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/diogocoding/meu-curriculo-app-reactnative">Meu Currículo App</a></h3>
-      <p>Aplicativo mobile criado para apresentar informações profissionais em uma experiência simples e responsiva.</p>
-      <p><strong>Stack:</strong> React Native, TypeScript.</p>
-      <a href="https://github.com/diogocoding/meu-curriculo-app-reactnative">Explorar repositório</a>
+      <h3><a href="https://github.com/diogocoding/LukeMuke-System">Luke Muke System</a></h3>
+      <p>Projeto full stack que integra uma aplicação frontend em React e TypeScript a uma camada backend desenvolvida em C# com ASP.NET Core. O foco está na comunicação entre as camadas da aplicação e na organização da solução, conectando conhecimentos de desenvolvimento web e backend em um mesmo projeto.</p>
+      <p><strong>Stack:</strong> C#, ASP.NET Core, React e TypeScript.</p>
+      <a href="https://github.com/diogocoding/LukeMuke-System">Explorar repositório</a>
     </td>
   </tr>
 </table>
