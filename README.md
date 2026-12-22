@@ -10,10 +10,10 @@
     </td>
     <td width="44%" valign="middle">
       <h1>Diogo Nascimento</h1>
-      <p><strong>Desenvolvimento de Software · Análise e Desenvolvimento de Sistemas</strong></p>
-      <p>Gosto de investigar problemas, conectar ideias e construir soluções digitais. Meu foco está em backend, integração de sistemas e aplicações com propósito.</p>
+      <p><strong>Desenvolvimento de Software · Análise e Desenvolvimento de Sistemas · Formação em SAP ABAP</strong></p>
+      <p>Estudante de Análise e Desenvolvimento de Sistemas, com foco em desenvolvimento backend, lógica de programação, SQL e formação em SAP ABAP. Gosto de investigar problemas, compreender processos e construir soluções digitais.</p>
       <p>
-        <a href="https://www.linkedin.com/in/diogo-nascimerito-da-silva-diogocoding">LinkedIn</a> ·
+        <a href="https://www.linkedin.com/in/diogo-nascimento-da-silva-diogocoding/">LinkedIn</a> ·
         <a href="mailto:diogocoding@gmail.com">E-mail</a> ·
         <a href="https://github.com/diogocoding?tab=repositories">Projetos</a>
       </p>
@@ -40,16 +40,49 @@ Gosto de trabalhar em projetos de ponta a ponta, da modelagem de dados e regras 
 
 > **Meu jeito de desenvolver:** curiosidade para investigar, método para construir e responsabilidade para entregar.
 
-## No que estou trabalhando
+## Direcionamento profissional
 
-- Aprofundando fundamentos de programação, orientação a objetos e arquitetura de software.
-- Desenvolvendo aplicações web com APIs, bancos de dados e interfaces integradas.
-- Estudando o ecossistema **SAP**, com foco na trilha de formação em **ABAP**.
-- Evoluindo em qualidade de código, testes, documentação e boas práticas de desenvolvimento.
+Estou direcionando meus estudos para o ecossistema **SAP**, com foco em **SAP ABAP**. Neste momento, estou fortalecendo a base que sustenta essa trilha:
+
+- Lógica de programação, estruturas de controle e resolução de problemas.
+- Java, orientação a objetos e fundamentos de desenvolvimento.
+- SQL, consultas, relacionamentos e manipulação de dados.
+- Conceitos de ERP, processos empresariais e fundamentos do ambiente SAP.
+- Fundamentos da linguagem ABAP e desenvolvimento no ecossistema SAP.
+
+Também continuo desenvolvendo aplicações web e APIs para consolidar conhecimentos de arquitetura, integração de sistemas e regras de negócio.
+
+## Tecnologias e fundamentos
+
+As tecnologias abaixo representam ferramentas com as quais já tive contato em estudos e projetos. A profundidade de experiência varia conforme a tecnologia.
+
+<div align="center">
+
+  **Backend e linguagens**
+
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,java,spring,nodejs,express,js,ts,python" alt="C sharp, .NET, Java, Spring, Node.js, Express, JavaScript, TypeScript e Python" />
+
+  **Frontend e mobile**
+
+  <img src="https://skillicons.dev/icons?i=react,nextjs,html,css,vite" alt="React, Next.js, HTML, CSS e Vite" />
+
+  **Banco de dados, cloud e ferramentas**
+
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,supabase,firebase,git,github,docker,vscode" alt="PostgreSQL, MySQL, SQLite, Supabase, Firebase, Git, GitHub, Docker e VS Code" />
+
+</div>
+
+### Fundamentos em desenvolvimento
+
+- Lógica de programação e estruturas de dados.
+- Programação orientada a objetos e organização em camadas.
+- APIs REST, integração entre sistemas e regras de negócio.
+- SQL, modelagem relacional e manipulação de dados.
+- Testes, versionamento, documentação e manutenção.
 
 ## Projetos em destaque
 
-Projetos que mostram diferentes frentes da minha experiência prática, desde sistemas web com regras de negócio e APIs até aplicações mobile.
+Projetos que demonstram minha experiência prática na construção de aplicações, APIs, integrações e soluções orientadas a processos.
 
 <table>
   <tr>
@@ -93,34 +126,6 @@ Projetos que mostram diferentes frentes da minha experiência prática, desde si
 
 </details>
 
-## Tecnologias e ferramentas
-
-As tecnologias abaixo representam ferramentas com as quais já tive contato em estudos e projetos. A profundidade de experiência varia conforme a tecnologia.
-
-<div align="center">
-
-  **Backend e linguagens**
-
-  <img src="https://skillicons.dev/icons?i=cs,dotnet,java,spring,nodejs,express,js,ts,python" alt="C sharp, .NET, Java, Spring, Node.js, Express, JavaScript, TypeScript e Python" />
-
-  **Frontend e mobile**
-
-  <img src="https://skillicons.dev/icons?i=react,nextjs,html,css,vite" alt="React, Next.js, HTML, CSS e Vite" />
-
-  **Banco de dados, cloud e ferramentas**
-
-  <img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,supabase,firebase,git,github,docker,vscode" alt="PostgreSQL, MySQL, SQLite, Supabase, Firebase, Git, GitHub, Docker e VS Code" />
-
-</div>
-
-### Fundamentos que busco fortalecer
-
-- Lógica de programação e estruturas de dados.
-- Programação orientada a objetos e organização em camadas.
-- APIs REST, integração entre sistemas e regras de negócio.
-- SQL, modelagem relacional e manipulação de dados.
-- Testes, versionamento, documentação e manutenção.
-
 ## Minha atividade no GitHub
 
 <div align="center">
@@ -153,7 +158,7 @@ Estou aberto a trocar experiências, colaborar em projetos e conhecer oportunida
   <a href="mailto:diogocoding@gmail.com">
     <img src="https://img.shields.io/badge/Entre%20em%20contato-E--mail-2563EB?style=for-the-badge&logo=gmail&logoColor=white" alt="Enviar email" />
   </a>
-  <a href="https://www.linkedin.com/in/diogo-nascimerito-da-silva-diogocoding">
+  <a href="https://www.linkedin.com/in/diogo-nascimento-da-silva-diogocoding/">
     <img src="https://img.shields.io/badge/Me%20encontre%20no-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
 
