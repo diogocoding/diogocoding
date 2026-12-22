@@ -1,30 +1,31 @@
 <!--
   README de perfil: github.com/diogocoding
-  Atualizado para destacar projetos, stack e trajetória sem inflar níveis de experiência.
+  Apresentação visual integrada à trajetória e aos projetos.
 -->
 
+<table>
+  <tr>
+    <td width="56%" valign="middle">
+      <img src="https://raw.githubusercontent.com/diogocoding/fotosteste/main/Diogo%20Nascimento%E2%80%99s%20Nighttime%20Developer%20Workspace.png" width="100%" alt="Ilustração do espaço pessoal de desenvolvimento de Diogo Nascimento, com referências aos seus interesses e à sua trajetória." />
+    </td>
+    <td width="44%" valign="middle">
+      <h1>Diogo Nascimento</h1>
+      <p><strong>Desenvolvimento de Software · Análise e Desenvolvimento de Sistemas</strong></p>
+      <p>Gosto de investigar problemas, conectar ideias e construir soluções digitais. Meu foco está em backend, integração de sistemas e aplicações com propósito.</p>
+      <p>
+        <a href="https://www.linkedin.com/in/diogo-nascimerito-da-silva-diogocoding">LinkedIn</a> ·
+        <a href="mailto:diogocoding@gmail.com">E-mail</a> ·
+        <a href="https://github.com/diogocoding?tab=repositories">Projetos</a>
+      </p>
+      <sub>Recife, Pernambuco, Brasil</sub>
+    </td>
+  </tr>
+</table>
+
 <div align="center">
-
-  <img src="https://raw.githubusercontent.com/diogocoding/fotosteste/main/Diogo%20Nascimento_%20Espa%C3%A7o%20Criativo%20de%20Desenvolvimento.png" width="100%" alt="Ilustração do espaço criativo de desenvolvimento de Diogo Nascimento" />
-
   <a href="https://github.com/diogocoding">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=700&lines=Transformando+problemas+em+solu%C3%A7%C3%B5es.;Backend%2C+integra%C3%A7%C3%B5es+e+experi%C3%AAncias+web.;Aprendizado+cont%C3%ADnuo%2C+projetos+reais+e+curiosidade." alt="Apresentação animada" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=700&lines=Transformando+problemas+em+solu%C3%A7%C3%B5es.;Backend%2C+integra%C3%A7%C3%B5es+e+experi%C3%AAncias+web.;Aprendizado+cont%C3%ADnuo%2C+projetos+reais+e+curiosidade." alt="Apresentação animada" />
   </a>
-
-  <p>
-    <a href="https://www.linkedin.com/in/diogo-nascimerito-da-silva-diogocoding">
-      <img src="https://img.shields.io/badge/LinkedIn-conectar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-    </a>
-    <a href="mailto:diogocoding@gmail.com">
-      <img src="https://img.shields.io/badge/Email-falar%20comigo-444444?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-    </a>
-    <a href="https://github.com/diogocoding?tab=repositories">
-      <img src="https://img.shields.io/badge/Projetos-explorar-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repositórios" />
-    </a>
-  </p>
-
-  <sub>Recife, Pernambuco, Brasil · ADS · Desenvolvimento de Software</sub>
-
 </div>
 
 ---
