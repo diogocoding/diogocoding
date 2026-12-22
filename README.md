@@ -60,22 +60,22 @@ Projetos que mostram diferentes frentes da minha experiência prática, desde si
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/diogocoding/meu-curriculo-app-reactnative">Meu Currículo App</a></h3>
-      <p>Aplicativo mobile desenvolvido para organizar e apresentar informações profissionais em uma interface própria. Um projeto voltado à construção de experiências mobile com componentes reutilizáveis e TypeScript.</p>
-      <p><strong>Stack:</strong> React Native e TypeScript.</p>
+      <p>Aplicativo mobile desenvolvido para organizar e apresentar informações profissionais em uma interface própria, com navegação por seções e janelas modais.</p>
+      <p><strong>Stack:</strong> React Native, Expo e TypeScript.</p>
       <a href="https://github.com/diogocoding/meu-curriculo-app-reactnative">Explorar repositório</a>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/diogocoding/asas-system">Sistema Asas</a></h3>
-      <p>Aplicação colaborativa com foco na organização de operações, gestão de informações e experiência de uso.</p>
-      <p><strong>Stack:</strong> React, Next.js e Supabase.</p>
+      <p>Aplicação web de acompanhamento de cadência comercial, com dashboard de performance, fila individual de leads, registro de interações e playbook.</p>
+      <p><strong>Stack:</strong> Next.js, React, JavaScript e Supabase.</p>
       <a href="https://github.com/diogocoding/asas-system">Explorar repositório</a>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/diogocoding/LukeMuke-System">Luke Muke System</a></h3>
-      <p>Projeto full stack que integra uma aplicação frontend em React e TypeScript a uma camada backend desenvolvida em C# com ASP.NET Core. O foco está na comunicação entre as camadas da aplicação e na organização da solução, conectando conhecimentos de desenvolvimento web e backend em um mesmo projeto.</p>
-      <p><strong>Stack:</strong> C#, ASP.NET Core, React e TypeScript.</p>
+      <p>Sistema de gestão para atelier de moda masculina, com API, painel administrativo, controle de produtos e variantes, ponto de venda e vitrine pública.</p>
+      <p><strong>Stack:</strong> C#, ASP.NET Core 8, Entity Framework Core, React, Vite e PostgreSQL.</p>
       <a href="https://github.com/diogocoding/LukeMuke-System">Explorar repositório</a>
     </td>
   </tr>
