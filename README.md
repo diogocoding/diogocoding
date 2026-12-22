@@ -5,7 +5,7 @@
 
 <div align="center">
 
-  <img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:111827,50:312e81,100:0f766e&text=Diogo%20Nascimento&fontColor=ffffff&fontSize=48&fontAlignY=42&desc=Software%20Developer%20%7C%20Building%20useful%20things&descAlignY=62&descSize=16" width="100%" alt="Banner Diogo Nascimento" />
+  <img src="https://raw.githubusercontent.com/diogocoding/fotosteste/main/Diogo%20Nascimento_%20Espa%C3%A7o%20Criativo%20de%20Desenvolvimento.png" width="100%" alt="Ilustração do espaço criativo de desenvolvimento de Diogo Nascimento" />
 
   <a href="https://github.com/diogocoding">
     <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=700&lines=Transformando+problemas+em+solu%C3%A7%C3%B5es.;Backend%2C+integra%C3%A7%C3%B5es+e+experi%C3%AAncias+web.;Aprendizado+cont%C3%ADnuo%2C+projetos+reais+e+curiosidade." alt="Apresentação animada" />
