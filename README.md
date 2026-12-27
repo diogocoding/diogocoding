@@ -10,7 +10,7 @@
     </td>
     <td width="44%" valign="middle">
       <h1>Diogo Nascimento</h1>
-      <p><strong>Desenvolvimento de Software · Análise e Desenvolvimento de Sistemas · Formação em SAP ABAP</strong></p>
+      <p><strong>Desenvolvimento de Software · Análise e Desenvolvimento de Sistemas · Estudos direcionados a SAP ABAP</strong></p>
       <p>Estudante de Análise e Desenvolvimento de Sistemas, com foco em desenvolvimento backend, lógica de programação, SQL e formação em SAP ABAP. Gosto de investigar problemas, compreender processos e construir soluções digitais.</p>
       <p>
         <a href="https://www.linkedin.com/in/diogo-nascimento-da-silva-diogocoding/">LinkedIn</a> ·
@@ -147,7 +147,7 @@ Projetos que demonstram minha experiência prática na construção de aplicaç�
 
 Minha formação anterior em Biologia me ensinou a observar, investigar e questionar. No desenvolvimento, aplico essa mentalidade para compreender requisitos, analisar comportamentos e buscar soluções consistentes.
 
-Também valorizo comunicação, colaboração e aprendizado contínuo. Tenho inglês avançado e gosto de explorar como tecnologia e processos podem trabalhar melhor juntos.
+Também valorizo comunicação, colaboração e aprendizado contínuo. Tenho inglês básico e sigo desenvolvendo minha comunicação técnica. Gosto de explorar como tecnologia e processos podem trabalhar melhor juntos.
 
 ## Vamos conversar?
 
